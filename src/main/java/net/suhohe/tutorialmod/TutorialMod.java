@@ -7,7 +7,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import static net.fabricmc.loader.impl.FabricLoaderImpl.MOD_ID;
-//test test 123 123
+//test test 123 fewr 123
 public class TutorialMod implements ModInitializer {
     public static final String MOD_ID = "tutorialmod";
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
